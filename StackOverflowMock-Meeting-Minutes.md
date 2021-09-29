@@ -1,4 +1,3 @@
-Welcome to the StackOverflowMock wiki! 
 Here you'll find a summary of team meetings categorized by sprint.
 
 SOEN 341 - Sprint 1 Planning
@@ -16,7 +15,6 @@ Actual End Time: 19:58 (EST) & 13:00 (EST)
 
 Facilitator: Phil
 
-
 Expected Attendance:
 
 Alex Vinokhodov, 
@@ -25,7 +23,6 @@ Tim Freiman,
 Joshua-James Nantel-Ouimet, 
 Lorne Geniele, 
 Samaninder Singh, 
-
 
 In Attendance:
 
@@ -41,13 +38,14 @@ Not In Attendance:
 Joshua-James Nantel-Ouimet (first-part Sept 25)
 
 
-Relevant Documents: Product Backlog
-Git Repository
-Topics of Discussion
+Relevant Documents: Product Backlog, 
+Git Repository, 
+
+Topics of Discussion:
 Planning Poker
+
 Time allocated: 35 min
 Desired Outcome: Decision
-
 
 Voting:
 For each story in the sprint backlog, each team member proposes a size (story points).
@@ -63,8 +61,8 @@ Stories that are not sprint ready should be broken down into smaller stories unt
 GitHub Milestones:
 Stories that are in a given Sprint are mapped to milestones in GitHub.
 
-Sprint Planning:
-Time allocated: 10 min
+Sprint Planning:    
+Time allocated: 10 min, 
 Desired Outcome: Information/Discussion
 
 Proposed Development Workflow:
