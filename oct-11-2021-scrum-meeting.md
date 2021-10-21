@@ -3,7 +3,7 @@
 **Actual Start Time:** 10:00 (EST) <br>
 **Expected End Time:** 10:15 (EST) <br>
 **Actual End Time:** 10::15 (EST) <br>
-**Facilitator:** Phi
+**Facilitator:** Phil
 <br><br>
 ## Expected Attendance
 - Alex Vinokhodov <br>
